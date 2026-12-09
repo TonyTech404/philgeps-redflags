@@ -1,0 +1,495 @@
+{
+  "source_rows": 18515260,
+  "awards_2000_2025": 4891380,
+  "value_trillion_php_2000_2025": 14.2,
+  "public_bidding_awards_2016_2025": 1573523,
+  "near_budget_share": 0.3232,
+  "near_budget_awards": 508641,
+  "near_budget_value_billion_php": 3211.7,
+  "over_budget_share": 0.0,
+  "robustness_single_award_notices": {
+    "awards": 1060564,
+    "near_budget_share": 0.4786
+  },
+  "ratio_buckets": {
+    "1 under 70%": {
+      "share": 0.3444,
+      "awards": 541861
+    },
+    "2 70-90%": {
+      "share": 0.0513,
+      "awards": 80716
+    },
+    "3 90-98%": {
+      "share": 0.1436,
+      "awards": 225905
+    },
+    "4 98-99.5%": {
+      "share": 0.1375,
+      "awards": 216337
+    },
+    "5 99.5-99.99%": {
+      "share": 0.2902,
+      "awards": 456690
+    },
+    "6 exactly 100%": {
+      "share": 0.033,
+      "awards": 51951
+    },
+    "7 over budget": {
+      "share": 0.0,
+      "awards": 63
+    }
+  },
+  "ratio_buckets_single_award_notices": {
+    "1 under 70%": 0.0356,
+    "2 70-90%": 0.0705,
+    "3 90-98%": 0.2117,
+    "4 98-99.5%": 0.2034,
+    "5 99.5-99.99%": 0.4298,
+    "6 exactly 100%": 0.0488,
+    "7 over budget": 0.0001
+  },
+  "awards_by_year_all_modes": {
+    "2016": 276349,
+    "2017": 315216,
+    "2018": 399497,
+    "2019": 423961,
+    "2020": 301285,
+    "2021": 32860,
+    "2022": 495992,
+    "2023": 590027,
+    "2024": 646259,
+    "2025": 371780
+  },
+  "near_budget_by_year": {
+    "2016": {
+      "share": 0.2429,
+      "awards": 150386
+    },
+    "2017": {
+      "share": 0.2538,
+      "awards": 153962
+    },
+    "2018": {
+      "share": 0.2802,
+      "awards": 170450
+    },
+    "2019": {
+      "share": 0.2773,
+      "awards": 175842
+    },
+    "2020": {
+      "share": 0.2679,
+      "awards": 122736
+    },
+    "2021": {
+      "share": 0.1934,
+      "awards": 17023
+    },
+    "2022": {
+      "share": 0.3992,
+      "awards": 167553
+    },
+    "2023": {
+      "share": 0.3694,
+      "awards": 225576
+    },
+    "2024": {
+      "share": 0.3871,
+      "awards": 243256
+    },
+    "2025": {
+      "share": 0.3814,
+      "awards": 146739
+    }
+  },
+  "near_budget_by_year_single_award_notices": {
+    "2016": 0.4152,
+    "2017": 0.3832,
+    "2018": 0.4219,
+    "2019": 0.43,
+    "2020": 0.4002,
+    "2021": 0.2808,
+    "2022": 0.5478,
+    "2023": 0.5346,
+    "2024": 0.5509,
+    "2025": 0.5411
+  },
+  "near_budget_by_category": {
+    "Vehicles": {
+      "share": 0.5588,
+      "awards": 24747
+    },
+    "Educational Materials and Supplies": {
+      "share": 0.5237,
+      "awards": 6124
+    },
+    "Grocery Items": {
+      "share": 0.5126,
+      "awards": 9592
+    },
+    "Fuels/Fuel Additives & Lubricants & Anti Corrosive": {
+      "share": 0.4895,
+      "awards": 17502
+    },
+    "General Merchandise": {
+      "share": 0.4816,
+      "awards": 56837
+    },
+    "Food Stuff": {
+      "share": 0.4427,
+      "awards": 30335
+    },
+    "Electrical Systems and Lighting Components": {
+      "share": 0.4341,
+      "awards": 11783
+    },
+    "Catering Services": {
+      "share": 0.4213,
+      "awards": 24139
+    },
+    "Hardware and Construction Supplies": {
+      "share": 0.4208,
+      "awards": 15113
+    },
+    "Vehicle Parts and Accessories": {
+      "share": 0.4083,
+      "awards": 10734
+    },
+    "Construction Projects": {
+      "share": 0.3974,
+      "awards": 530923
+    },
+    "Vehicle Repair and Maintenance": {
+      "share": 0.3916,
+      "awards": 5554
+    },
+    "General Repair and Maintenance Services": {
+      "share": 0.3837,
+      "awards": 5583
+    },
+    "Construction Materials and Supplies": {
+      "share": 0.3707,
+      "awards": 103012
+    },
+    "Services": {
+      "share": 0.3626,
+      "awards": 9298
+    },
+    "Sporting Goods": {
+      "share": 0.358,
+      "awards": 5047
+    },
+    "Garments": {
+      "share": 0.348,
+      "awards": 5529
+    },
+    "Office Equipment": {
+      "share": 0.3435,
+      "awards": 21255
+    },
+    "Consulting Services": {
+      "share": 0.3256,
+      "awards": 7596
+    },
+    "Agricultural Machinery and Equipment": {
+      "share": 0.3135,
+      "awards": 12340
+    },
+    "Office Supplies and Devices": {
+      "share": 0.3132,
+      "awards": 51115
+    },
+    "Security Services": {
+      "share": 0.3086,
+      "awards": 7608
+    },
+    "Hotel and Lodging and Meeting Facilities": {
+      "share": 0.3065,
+      "awards": 6757
+    },
+    "Agricultural Products (Seeds, Seedlings, Plants..)": {
+      "share": 0.2882,
+      "awards": 15013
+    },
+    "Printing Services": {
+      "share": 0.2868,
+      "awards": 9558
+    },
+    "Airconditioning and Airconditioning Systems": {
+      "share": 0.2756,
+      "awards": 6154
+    },
+    "Furniture": {
+      "share": 0.2711,
+      "awards": 10967
+    },
+    "Electrical Supplies": {
+      "share": 0.2542,
+      "awards": 8469
+    },
+    "Information Technology": {
+      "share": 0.2518,
+      "awards": 31594
+    },
+    "Office Equipment Supplies and Consumables": {
+      "share": 0.2512,
+      "awards": 20330
+    },
+    "Water Service Connection Materials/Fittings": {
+      "share": 0.2455,
+      "awards": 11775
+    },
+    "Information Technology Parts & Accessories & Perip": {
+      "share": 0.2197,
+      "awards": 14311
+    },
+    "Janitorial Supplies": {
+      "share": 0.202,
+      "awards": 9645
+    },
+    "Medical and Dental Equipment": {
+      "share": 0.1433,
+      "awards": 16340
+    },
+    "Hospital / Medical Equipment": {
+      "share": 0.142,
+      "awards": 18003
+    },
+    "Books, Maps and Other Publications": {
+      "share": 0.1188,
+      "awards": 8142
+    },
+    "Drugs and Medicines": {
+      "share": 0.1031,
+      "awards": 119053
+    },
+    "Laboratory Supplies and Equipment": {
+      "share": 0.1006,
+      "awards": 54353
+    },
+    "Medical Supplies and Laboratory Instrument": {
+      "share": 0.0888,
+      "awards": 114803
+    }
+  },
+  "construction_contractors_30plus": 4171,
+  "construction_contractors_median_near_share": 0.383,
+  "named_firms": [
+    {
+      "name": "SUNWEST, INC.",
+      "awards": 779,
+      "value_billion_php": 85.65,
+      "near_budget_share": 0.0141,
+      "near_budget_percentile": 0.031,
+      "median_ratio": 0.9689
+    },
+    {
+      "name": "MG SAMIDAN CONSTRUCTION",
+      "awards": 531,
+      "value_billion_php": 50.35,
+      "near_budget_share": 0.2109,
+      "near_budget_percentile": 0.289,
+      "median_ratio": 0.9695
+    },
+    {
+      "name": "LEGACY CONSTRUCTION CORPORATION",
+      "awards": 811,
+      "value_billion_php": 47.49,
+      "near_budget_share": 0.1825,
+      "near_budget_percentile": 0.256,
+      "median_ratio": 0.976
+    },
+    {
+      "name": "QM BUILDERS",
+      "awards": 762,
+      "value_billion_php": 45.71,
+      "near_budget_share": 0.1759,
+      "near_budget_percentile": 0.243,
+      "median_ratio": 0.9823
+    },
+    {
+      "name": "HI-TONE CONSTRUCTION & DEVELOPMENT CORPORATION",
+      "awards": 726,
+      "value_billion_php": 42.72,
+      "near_budget_share": 0.0565,
+      "near_budget_percentile": 0.093,
+      "median_ratio": 0.9675
+    },
+    {
+      "name": "ST. TIMOTHY CONSTRUCTION CORPORATION",
+      "awards": 850,
+      "value_billion_php": 38.55,
+      "near_budget_share": 0.1,
+      "near_budget_percentile": 0.151,
+      "median_ratio": 0.97
+    },
+    {
+      "name": "ALPHA & OMEGA GEN. CONTRACTOR & DEVELOPMENT CORP.",
+      "awards": 832,
+      "value_billion_php": 37.53,
+      "near_budget_share": 0.0901,
+      "near_budget_percentile": 0.138,
+      "median_ratio": 0.97
+    },
+    {
+      "name": "EGB CONSTRUCTION CORPORATION",
+      "awards": 738,
+      "value_billion_php": 34.12,
+      "near_budget_share": 0.3726,
+      "near_budget_percentile": 0.492,
+      "median_ratio": 0.9798
+    },
+    {
+      "name": "L.R. TIQUI BUILDERS, INC.",
+      "awards": 334,
+      "value_billion_php": 26.04,
+      "near_budget_share": 0.003,
+      "near_budget_percentile": 0.024,
+      "median_ratio": 0.9698
+    },
+    {
+      "name": "ROYAL CROWN MONARCH CONSTRUCTION & SUPPLIES CORP.",
+      "awards": 372,
+      "value_billion_php": 24.3,
+      "near_budget_share": 0.0215,
+      "near_budget_percentile": 0.04,
+      "median_ratio": 0.97
+    },
+    {
+      "name": "CENTERWAYS CONSTRUCTION AND DEVELOPMENT INC.",
+      "awards": 287,
+      "value_billion_php": 21.55,
+      "near_budget_share": 0.0557,
+      "near_budget_percentile": 0.091,
+      "median_ratio": 0.9693
+    },
+    {
+      "name": "ROAD EDGE TRADING AND DEVELOPMENT SERVICES",
+      "awards": 283,
+      "value_billion_php": 15.68,
+      "near_budget_share": 0.1555,
+      "near_budget_percentile": 0.216,
+      "median_ratio": 0.975
+    },
+    {
+      "name": "TRIPLE 8 CONST. & SUPPLY INC.",
+      "awards": 337,
+      "value_billion_php": 15.35,
+      "near_budget_share": 0.0148,
+      "near_budget_percentile": 0.031,
+      "median_ratio": 0.9499
+    },
+    {
+      "name": "WAWAO BUILDERS",
+      "awards": 168,
+      "value_billion_php": 9.13,
+      "near_budget_share": 0.0536,
+      "near_budget_percentile": 0.087,
+      "median_ratio": 0.9601
+    },
+    {
+      "name": "TOPNOTCH CATALYST BUILDERS INC.",
+      "awards": 156,
+      "value_billion_php": 7.93,
+      "near_budget_share": 0.0064,
+      "near_budget_percentile": 0.025,
+      "median_ratio": 0.9692
+    }
+  ],
+  "named_firms_found": 15,
+  "named_vs_all_contractors": {
+    "bn": {
+      "named_median": 34.1175,
+      "others_median": 0.4433
+    },
+    "avg_m": {
+      "named_median": 58.5584,
+      "others_median": 5.4788
+    },
+    "n_pe": {
+      "named_median": 26.0,
+      "others_median": 10.0
+    },
+    "growth": {
+      "named_median": 2.33,
+      "others_median": 1.1225
+    },
+    "med_r": {
+      "named_median": 0.9698,
+      "others_median": 0.9908
+    },
+    "near": {
+      "named_median": 0.0565,
+      "others_median": 0.3846
+    },
+    "b9598": {
+      "named_median": 0.4741,
+      "others_median": 0.1316
+    }
+  },
+  "top150_named_count": 14,
+  "named_vs_top150_peers": {
+    "bn": {
+      "named_median": 35.8217,
+      "others_median": 13.0976
+    },
+    "avg_m": {
+      "named_median": 58.7004,
+      "others_median": 57.8353
+    },
+    "n_pe": {
+      "named_median": 26.5,
+      "others_median": 27.0
+    },
+    "growth": {
+      "named_median": 2.2196,
+      "others_median": 1.2143
+    },
+    "med_r": {
+      "named_median": 0.9699,
+      "others_median": 0.9701
+    },
+    "near": {
+      "named_median": 0.0733,
+      "others_median": 0.1161
+    },
+    "b9598": {
+      "named_median": 0.4636,
+      "others_median": 0.3688
+    }
+  },
+  "named_in_top_decile_of_near_budget": 0,
+  "named_in_bottom_third_of_near_budget": 14,
+  "construction_ratio_buckets_named_vs_others": {
+    "1 under 70%": {
+      "named": 0.0285,
+      "others": 0.0618
+    },
+    "2 70-90%": {
+      "named": 0.0112,
+      "others": 0.0379
+    },
+    "3 90-98%": {
+      "named": 0.6377,
+      "others": 0.2796
+    },
+    "4 98-99.5%": {
+      "named": 0.2014,
+      "others": 0.219
+    },
+    "5 99.5-99.99%": {
+      "named": 0.1147,
+      "others": 0.3926
+    },
+    "6 exactly 100%": {
+      "named": 0.0064,
+      "others": 0.009
+    },
+    "7 over budget": {
+      "named": 0.0001,
+      "others": 0.0001
+    }
+  }
+}
